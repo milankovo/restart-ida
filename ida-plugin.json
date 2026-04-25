@@ -1,0 +1,34 @@
+{
+    "IDAMetadataDescriptorVersion": 1,
+    "plugin": {
+        "name": "restart-ida",
+        "version": "1.0.0",
+        "entryPoint": "restart_ida.py",
+        "description": "Save the current database and restart IDA against the same IDB.",
+        "license": "MIT",
+        "idaVersions": ">=9.0",
+        "platforms": [
+            "windows-x86_64",
+            "linux-x86_64",
+            "macos-x86_64",
+            "macos-aarch64"
+        ],
+        "categories": [
+            "api-scripting-and-automation"
+        ],
+        "keywords": [
+            "restart",
+            "reload",
+            "relaunch"
+        ],
+        "urls": {
+            "repository": "https://github.com/milankovo/restart-ida"
+        },
+        "authors": [
+            {
+                "name": "Milankovo",
+                "email": "restart-ida@noreply.github.com"
+            }
+        ]
+    }
+}
